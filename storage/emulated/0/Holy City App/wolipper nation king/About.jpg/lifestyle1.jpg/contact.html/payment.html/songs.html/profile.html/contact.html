@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monaco Wolipper Nation</title>
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background-color:black;
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+/* NAVIGATION */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:18px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+   
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:60vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:url('smokings2.jpg') center/cover;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+/* SOCIAL ICONS */
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:nowrap;
+    margin-top:20px;
+}
+
+.social-icons a{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:rgba(255,255,255,0.15);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:28px;
+    text-decoration:none;
+    transition:0.3s;
+    backdrop-filter:blur(5px);
+}
+
+.social-icons a:hover{
+    transform:scale(1.1);
+    background:#38bdf8;
+}
+
+/* CONTACT SECTION */
+
+.features{
+    padding:80px 8%;
+    background-image:url('whatsapp.jpg');
+}
+
+.contact{
+    background:rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.contact h2{
+    margin-bottom:25px;
+    color:#38bdf8;
+    font-size:35px;
+}
+
+.whatsapp-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:15px 35px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.whatsapp-btn:hover{
+    transform:scale(1.05);
+    background:white;
+    color:#25D366;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:30px 20px;
+    background:#0f172a;
+    color:white;
+}
+
+.footer-social{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:15px;
+    
+}
+
+.footer-social a{
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.footer-social a i{
+    margin-right:6px;
+}
+
+.footer-social a:hover{
+    color:#38bdf8;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    nav ul li{
+        margin:0 10px;
+    }
+
+    .hero-content h1{
+        font-size:35px;
+    }
+
+    .social-icons{
+        gap:15px;
+    }
+
+    .social-icons a{
+        width:50px;
+        height:50px;
+        font-size:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">Wolipper Nation</div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="songs.html">Songs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Contact Monaco</h1>
+
+        <!-- SOCIAL MEDIA ICONS -->
+
+        <div class="social-icons">
+
+            <a href="https://wa.me/256794580000" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://instagram.com/monaco" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://twitter.com/monaco" target="_blank">
+                <i class="fab fa-x-twitter"></i>
+            </a>
+
+            <a href="https://facebook.com/monaco" target="facebook.jpg">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://tiktok.com/@monaco" target="_blank">
+                <i class="fab fa-tiktok"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="features">
+
+    <div class="contact">
+
+        <h2>Contacts</h2>
+
+        <!-- DIRECT WHATSAPP BUTTON -->
+
+        <a href="https://wa.me/256794580000?text=Hello%20Monaco" 
+           class="whatsapp-btn" 
+           target="_blank">
+
+           <i class="fab fa-whatsapp"></i>
+           Message Me On WhatsApp
+
+        </a>
+
+    </div>
+    
+
+</section>
+    <div class="footer-social">
+
+        <a href="https://instagram.com/monaco" target="">
+            <i class="fab fa-instagram"></i> @monaco
+        </a>
+        <br/>
+        <a href="https://facebook.com/monaco" target="_blank">
+            <i class="fab fa-facebook-f"></i>@monaco
+        </a>
+
+        <a href="https://tiktok.com/@monaco" target="_blank">
+            <i class="fab fa-tiktok"></i>@monaco
+        </a>
+
+    </div>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>© 2026 Wolipper Nation | All Rights Reserved</p>
+
+    
+
+</footer>
+
+</body>
+</html>

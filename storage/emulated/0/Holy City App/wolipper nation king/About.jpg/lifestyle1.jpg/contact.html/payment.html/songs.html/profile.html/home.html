@@ -1,1 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monaco wolipper Nation</title>
 
+<style>
+*{
+    margin:0;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+ ;
+    color:black;
+    background:black;
+}
+
+/* NAVIGATION */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background-image: url('home1.jpg');
+    backdrop-filter:blur(10px);
+    position:fixed;
+    width:100%;
+    top:0;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:18px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* HERO SECTION */
+.hero{
+    height:60vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:url('smokings2.jpg') center/cover;
+}
+
+.hero-content h1{
+    font-size:17px;
+    margin-bottom:3px;
+    
+}
+
+.hero-content p{
+    font-size:14px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.2;
+   
+    
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:#0f172a;
+    transform:scale(1.05);
+}
+.btw{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+   
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:18px;
+    transition:0.3s;
+}
+    .btw:hover{
+    background:white;
+    color:#0f172a;
+    transform:scale(1.05);
+}
+    
+/* FEATURES */
+.features{
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    background:url('lifestyle1.jpg');
+    color:black;
+}
+
+.card1{
+    background-image:url('home1.jpg');
+    padding:35px;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:black;
+}
+.And{
+    background-image:url('home1.jpg');
+    padding:35px;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+    
+.And:hover{
+    transform:translateY(-10px);
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#0f172a;
+    color:#94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Wolipper Nation</div>
+
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="songs.html">Songs</a></li>
+        <li><a href="newcontact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>The best hit songs from Monaco the up-coming Artist of this generation.</h1>
+        <p>
+            <p> Great, and powerfull music that you wouldn't try not to listen to.</p>
+        <p>Wolipper music is on all phones, tablets and computer platforms.
+            Relax and enjoy music
+        </p>
+
+        <a href="video.mp4" class="btn">Listen Now</a>
+    </div>
+</section>
+
+<section class="features">
+
+    <div class="card1">
+        <h2>The Uprising Artist</h2>
+        <p>
+            Monaco is an upcoming artist who is talented.
+            I perform dancehall music.
+        </p>
+    </div>
+
+    <div class="btw">
+        <h2>The Music Of Monaco</h2>
+        <p>dancehall music</p>
+                <a  class="freestyling" href="video.mp4" videocontrols">Monaco Freestyling video</a>.</p><br>
+       
+            <video style="width:300px; height:150px; border-radius:5px; border:3px solid blue; box-shadow:0px 0px 10px gray;" controls>
+    <source src="video.mp4" type="video/mp4">
+</video>
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Muisical Journey</h2>
+        <p>
+         This is about my lifestyle through journey music.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+   © 2026 WolipperNation | All Rights Reserved
+</footer>
+
+</body>
+</html>
